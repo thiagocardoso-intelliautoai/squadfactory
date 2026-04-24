@@ -1,0 +1,14 @@
+{
+  "name": "squad-factory",
+  "version": "1.0.0",
+  "description": "Standalone repo para criação de squads AIOX",
+  "private": true,
+  "scripts": {
+    "validate": "node core/scripts/squad/squad-validator.js"
+  },
+  "dependencies": {
+    "fs-extra": "^11.2.0",
+    "js-yaml": "^4.1.0",
+    "ajv": "^8.12.0"
+  }
+}
